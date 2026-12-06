@@ -240,6 +240,7 @@ footer a{color:var(--gold)}
 @media(max-width:600px){.bg{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.bc{padding:7px;border-radius:20px}.go{font-size:13px;padding:8px;left:6px;right:6px;bottom:6px;transform:none}.go .w{display:none}.bb h3{font-size:18px}.inside{gap:8px}.in span{font-size:12px;padding:6px}.st div{padding:16px}.lead{font-size:16px}#faqs{padding:4px 16px}summary{font-size:17px}}
 @media(max-width:420px){.brand b{display:none}}
 .stats .st{padding:0}
+@media(max-width:760px){.hero{display:flex;flex-direction:column}.hero .hin{order:1}.hero .scene{position:relative;inset:auto;order:2;width:100%;height:auto;aspect-ratio:660/700;max-height:460px;opacity:1;margin:-6px auto 0}.hero::after{height:90px}}
 </style>
 </head>
 <body>
@@ -530,6 +531,9 @@ const step=dir=>roll.scrollBy({left:dir*((roll.firstElementChild?.offsetWidth||2
 document.getElementById("prev").addEventListener("click",()=>step(-1));
 document.getElementById("next").addEventListener("click",()=>step(1));
 roll.addEventListener("keydown",e=>{if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
+const scn=document.querySelector(".hero .scene"),smq=matchMedia("(max-width:760px)");
+const fitScene=()=>{if(smq.matches){scn.setAttribute("viewBox","690 60 660 700");scn.setAttribute("preserveAspectRatio","xMidYMid meet")}else{scn.setAttribute("viewBox","0 0 1440 800");scn.setAttribute("preserveAspectRatio","xMidYMax slice")}};
+fitScene();smq.addEventListener("change",fitScene);
 render();fx();
 const prog=document.getElementById("prog"),bar=document.getElementById("bar"),hero=document.querySelector(".hero"),endS=document.querySelector(".end");
 let ticking=false;
