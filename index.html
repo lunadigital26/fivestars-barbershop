@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Five Stars Barbershop</title>
-<meta name="theme-color" content="#050506">
+<meta name="theme-color" content="#ffffff">
 <meta name="description" content="5 Stars Barbershop: Lawrence MA, Dracut MA y Pelham NH. Más de 20 barberos. Reserva con tu barbero en línea.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -335,6 +335,41 @@ nav.bb-open{z-index:80}
 .hero h1 span{animation:none}
 .spot::before{display:none}
 }
+
+/* ===== LIGHT THEME (white background) ===== */
+:root{color-scheme:light;--bg:#ffffff;--ink:#16130f;--mut:#5c564d;--gold:#8a6428;--gold2:#a77d3d;--goldd:#8f6b34;--glass:#ffffff;--glass2:#faf7f1;--edge:rgba(22,19,15,.1);--edge2:rgba(167,125,61,.45);--txt:#7a5820;--sh:0 14px 36px rgba(30,22,10,.09)}
+body{background:#fff;color:var(--ink)}
+.aura{background:#fff}
+.aura i{display:none}
+.gl{background:#fff;box-shadow:var(--sh)}
+.nv{background:rgba(255,255,255,.88);box-shadow:0 8px 26px rgba(30,22,10,.08)}
+.links a:hover,.links a.on{background:rgba(167,125,61,.1)}
+.lang{background:#fff}
+.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+.ghost,.ghost2,.chip,.search input,.arr button,.reel{background:#fff;color:var(--ink)}
+.ghost:hover{background:#faf6ee}
+.arr button:hover{background:var(--ink);color:#fff}
+.search input::placeholder{color:#8a847b}
+.hero::before{background:linear-gradient(90deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.9) 38%,rgba(255,255,255,.35) 70%,rgba(255,255,255,.05) 100%)}
+.hero p,.open{color:#3d3830}
+.hero h1 span{background-image:linear-gradient(90deg,#8a6428,#b48a45,#6e4e1c,#b48a45)}
+.hero .float{background:rgba(255,255,255,.9);color:var(--ink)}
+.hero .float span{color:#3d3830}
+.mq{background:#faf7f1}
+.mq div{color:#6e6658}
+.in{color:#fff}
+.pkc{background:linear-gradient(160deg,rgba(217,184,120,.18),#fff)!important}
+.big{background-image:linear-gradient(180deg,#b48a45,#8a6428 55%,#5e4216)}
+.end .wrap{background:radial-gradient(600px 300px at 50% 0%,rgba(217,184,120,.25),transparent 70%),#fbf8f2!important}
+.bar{background:rgba(255,255,255,.9);box-shadow:0 18px 44px rgba(30,22,10,.18)}
+.bb-menu{background:rgba(255,255,255,.97);box-shadow:0 24px 60px rgba(30,22,10,.18)}
+.bb-menu>a:hover,.bb-menu>a:focus-visible{background:rgba(167,125,61,.1)}
+.bb-mb{background:#fff}
+.bb-say{box-shadow:0 10px 24px rgba(30,22,10,.2)}
+.lc .pic,.ph{background:#eee}
+footer{background:#faf7f1}
+@media (max-width:900px){.hero::before{background:linear-gradient(180deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.9) 40%,rgba(255,255,255,.97) 100%)}}
+@media (max-width:900px),(hover:none){.gl{background:#fff!important}}
 </style>
 </head>
 <body>
